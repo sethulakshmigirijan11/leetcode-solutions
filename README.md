@@ -5,37 +5,38 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 3 | 3 | 0 | 0 |
+| 4 | 4 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 2 days | 3 |
+| 3 days | 3 days | 4 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-11-26 | 1 |
 | 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
+| 2026-12-03 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 3 | 100% |
-| Sorting | 2 | 67% |
-| Two Pointers | 2 | 67% |
-| Binary Search | 1 | 33% |
-| Hash Table | 1 | 33% |
+| Array | 4 | 100% |
+| Hash Table | 2 | 50% |
+| Sorting | 2 | 50% |
+| Two Pointers | 2 | 50% |
+| Binary Search | 1 | 25% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 4 |
+| [Array](Topics/array/) | 5 |
 | [Binary Search](Topics/binary-search/) | 1 |
-| [Hash Table](Topics/hash-table/) | 2 |
+| [Hash Table](Topics/hash-table/) | 3 |
 | [math](Topics/math/) | 0 |
 | [Sorting](Topics/sorting/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 2 |
