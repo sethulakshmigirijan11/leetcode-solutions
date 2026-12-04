@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 4 | 4 | 0 | 0 |
+| 5 | 5 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 3 days | 4 |
+| 4 days | 4 days | 5 |
 
 | Date | Problems |
 | --- | ---: |
@@ -19,25 +19,26 @@ Contains topicwise list of solved problems.
 | 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
 | 2026-12-03 | 1 |
+| 2026-12-04 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 4 | 100% |
-| Hash Table | 2 | 50% |
-| Sorting | 2 | 50% |
-| Two Pointers | 2 | 50% |
-| Binary Search | 1 | 25% |
+| Array | 5 | 100% |
+| Hash Table | 3 | 60% |
+| Sorting | 3 | 60% |
+| Two Pointers | 3 | 60% |
+| Binary Search | 2 | 40% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 5 |
-| [Binary Search](Topics/binary-search/) | 1 |
-| [Hash Table](Topics/hash-table/) | 3 |
+| [Array](Topics/array/) | 6 |
+| [Binary Search](Topics/binary-search/) | 2 |
+| [Hash Table](Topics/hash-table/) | 4 |
 | [math](Topics/math/) | 0 |
-| [Sorting](Topics/sorting/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 2 |
+| [Sorting](Topics/sorting/) | 3 |
+| [Two Pointers](Topics/two-pointers/) | 3 |
 <!---LeetHub Summary End-->
