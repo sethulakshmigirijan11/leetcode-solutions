@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-07T14:20:42.079Z",
+  "updatedAt": "2026-12-08T14:47:07.700Z",
   "problems": [
     {
       "frontendId": "121",
@@ -144,6 +144,26 @@
           "path": "0448-find-all-numbers-disappeared-in-an-array/0448-find-all-numbers-disappeared-in-an-array.py",
           "sha": "87cb388a13f0335b2e7c12a96e4a66170b52fb30",
           "lastSyncedAt": "2026-12-03T14:26:58.363Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "496",
+      "title": "Next Greater Element I",
+      "slug": "next-greater-element-i",
+      "problemName": "0496-next-greater-element-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/next-greater-element-i/",
+      "folderPath": "0496-next-greater-element-i/",
+      "readmePath": "0496-next-greater-element-i/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0496-next-greater-element-i.py",
+          "path": "0496-next-greater-element-i/0496-next-greater-element-i.py",
+          "sha": "0db768c31bc475b48e198e050775403275c19321",
+          "lastSyncedAt": "2026-12-08T14:47:07.700Z"
         }
       ]
     }
