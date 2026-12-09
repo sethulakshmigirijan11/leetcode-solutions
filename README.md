@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 7 | 7 | 0 | 0 |
+| 8 | 8 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 4 days | 7 |
+| 3 days | 4 days | 8 |
 
 | Date | Problems |
 | --- | ---: |
@@ -22,27 +22,28 @@ Contains topicwise list of solved problems.
 | 2026-12-04 | 1 |
 | 2026-12-07 | 1 |
 | 2026-12-08 | 1 |
+| 2026-12-09 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 7 | 100% |
-| Hash Table | 4 | 57% |
-| Sorting | 3 | 43% |
-| Two Pointers | 3 | 43% |
-| Binary Search | 2 | 29% |
-| Dynamic Programming | 1 | 14% |
-| Monotonic Stack | 1 | 14% |
-| Stack | 1 | 14% |
+| Array | 8 | 100% |
+| Hash Table | 4 | 50% |
+| Sorting | 3 | 38% |
+| Two Pointers | 3 | 38% |
+| Binary Search | 2 | 25% |
+| Dynamic Programming | 2 | 25% |
+| Monotonic Stack | 1 | 13% |
+| Stack | 1 | 13% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 8 |
+| [Array](Topics/array/) | 9 |
 | [Binary Search](Topics/binary-search/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 1 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Hash Table](Topics/hash-table/) | 5 |
 | [math](Topics/math/) | 0 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
