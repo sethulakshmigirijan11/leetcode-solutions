@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-07T14:20:42.079Z",
+  "updatedAt": "2026-12-09T14:09:21.524Z",
   "problems": [
+    {
+      "frontendId": "118",
+      "title": "Pascal's Triangle",
+      "slug": "pascals-triangle",
+      "problemName": "0118-pascals-triangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/pascals-triangle/",
+      "folderPath": "0118-pascals-triangle/",
+      "readmePath": "0118-pascals-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0118-pascals-triangle.py",
+          "path": "0118-pascals-triangle/0118-pascals-triangle.py",
+          "sha": "cdc17fe41efb880760355687d164af26e76d7a47",
+          "lastSyncedAt": "2026-12-09T14:09:21.524Z"
+        }
+      ]
+    },
     {
       "frontendId": "121",
       "title": "Best Time to Buy and Sell Stock",
