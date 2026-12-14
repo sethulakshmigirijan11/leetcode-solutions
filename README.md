@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 10 | 10 | 0 | 0 |
+| 11 | 11 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 5 days | 5 days | 10 |
+| 1 days | 5 days | 11 |
 
 | Date | Problems |
 | --- | ---: |
@@ -25,35 +25,38 @@ Contains topicwise list of solved problems.
 | 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
+| 2026-12-14 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 10 | 100% |
-| Hash Table | 6 | 60% |
-| Sorting | 4 | 40% |
-| Two Pointers | 3 | 30% |
-| Binary Search | 2 | 20% |
-| Dynamic Programming | 2 | 20% |
-| Boyer–Moore Majority Vote Algorithm | 1 | 10% |
-| Counting | 1 | 10% |
-| Divide and Conquer | 1 | 10% |
-| Monotonic Stack | 1 | 10% |
+| Array | 11 | 100% |
+| Hash Table | 6 | 55% |
+| Sorting | 4 | 36% |
+| Two Pointers | 3 | 27% |
+| Binary Search | 2 | 18% |
+| Dynamic Programming | 2 | 18% |
+| Boyer–Moore Majority Vote Algorithm | 1 | 9% |
+| Counting | 1 | 9% |
+| Design | 1 | 9% |
+| Divide and Conquer | 1 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 11 |
+| [Array](Topics/array/) | 12 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Counting](Topics/counting/) | 1 |
+| [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Hash Table](Topics/hash-table/) | 7 |
 | [math](Topics/math/) | 0 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
+| [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 4 |
 | [Stack](Topics/stack/) | 1 |
