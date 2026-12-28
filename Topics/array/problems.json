@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-22T16:20:25.938Z",
+  "updatedAt": "2026-12-28T15:22:34.601Z",
   "problems": [
     {
       "frontendId": "118",
@@ -324,6 +324,26 @@
           "path": "0645-set-mismatch/0645-set-mismatch.py",
           "sha": "eefce06baff72a60197d999794ac60d47494ed84",
           "lastSyncedAt": "2026-12-22T16:20:25.938Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "744",
+      "title": "Find Smallest Letter Greater Than Target",
+      "slug": "find-smallest-letter-greater-than-target",
+      "problemName": "0744-find-smallest-letter-greater-than-target",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-smallest-letter-greater-than-target/",
+      "folderPath": "0744-find-smallest-letter-greater-than-target/",
+      "readmePath": "0744-find-smallest-letter-greater-than-target/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0744-find-smallest-letter-greater-than-target.py",
+          "path": "0744-find-smallest-letter-greater-than-target/0744-find-smallest-letter-greater-than-target.py",
+          "sha": "b66bfa65444c0f5f1b89b2309c28f5628ad3c460",
+          "lastSyncedAt": "2026-12-28T15:22:34.601Z"
         }
       ]
     }
