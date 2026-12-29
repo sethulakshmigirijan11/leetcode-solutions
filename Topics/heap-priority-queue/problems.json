@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "heap-priority-queue",
+    "name": "Heap (Priority Queue)",
+    "tagId": "61050"
+  },
+  "updatedAt": "2026-12-29T15:55:45.264Z",
+  "problems": [
+    {
+      "frontendId": "506",
+      "title": "Relative Ranks",
+      "slug": "relative-ranks",
+      "problemName": "0506-relative-ranks",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/relative-ranks/",
+      "folderPath": "0506-relative-ranks/",
+      "readmePath": "0506-relative-ranks/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0506-relative-ranks.py",
+          "path": "0506-relative-ranks/0506-relative-ranks.py",
+          "sha": "858b8917ce7997847a0e32581b712987c41a9f35",
+          "lastSyncedAt": "2026-12-29T15:55:45.264Z"
+        }
+      ]
+    }
+  ]
+}
