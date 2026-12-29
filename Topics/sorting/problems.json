@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-22T16:20:25.938Z",
+  "updatedAt": "2026-12-29T15:55:45.264Z",
   "problems": [
     {
       "frontendId": "169",
@@ -84,6 +84,26 @@
           "path": "0414-third-maximum-number/0414-third-maximum-number.py",
           "sha": "4d870fe09706e17285dbc8b531d2b45a17cecdf6",
           "lastSyncedAt": "2026-12-02T06:17:38.900Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "506",
+      "title": "Relative Ranks",
+      "slug": "relative-ranks",
+      "problemName": "0506-relative-ranks",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/relative-ranks/",
+      "folderPath": "0506-relative-ranks/",
+      "readmePath": "0506-relative-ranks/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0506-relative-ranks.py",
+          "path": "0506-relative-ranks/0506-relative-ranks.py",
+          "sha": "858b8917ce7997847a0e32581b712987c41a9f35",
+          "lastSyncedAt": "2026-12-29T15:55:45.264Z"
         }
       ]
     },
